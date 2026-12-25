@@ -20,17 +20,17 @@ jobs:
       - name: Compilar
         run: chmod +x gradlew && ./gradlew assembleDebug
       - name: Copiar APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk alarma.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk vencimientos.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: alarma-debug-apk
-          path: alarma.apk
+          name: vencimientos-debug-apk
+          path: vencimientos.apk
       - name: Publicar en Releases
         if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: Alarma (build ${{ github.run_number }})
+          name: Vencimientos (build ${{ github.run_number }})
           body: APK de debug para instalar directo en el celu.
-          files: alarma.apk
+          files: vencimientos.apk
           make_latest: true

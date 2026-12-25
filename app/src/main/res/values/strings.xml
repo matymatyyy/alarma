@@ -1,7 +1,3 @@
 <resources>
-    <string name="app_name">Alarma</string>
-    <string name="widget_quick_name">Alarma de mañana</string>
-    <string name="widget_quick_desc">Un toque y mañana te despierta. Con − y + cambiás la hora.</string>
-    <string name="widget_next_name">Próxima alarma</string>
-    <string name="widget_next_desc">Muestra cuándo suena la próxima alarma y deja saltearla.</string>
+    <string name="app_name">Vencimientos</string>
 </resources>

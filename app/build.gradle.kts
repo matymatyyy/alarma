@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.maty.alarma"
+    namespace = "com.maty.vencimientos"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.maty.alarma"
+        applicationId = "com.maty.vencimientos"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
@@ -51,7 +51,7 @@ dependencies {
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
     implementation(libs.androidx.datastore.preferences)
-    implementation(libs.androidx.glance.appwidget)
+    implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.kotlinx.coroutines.android)
     debugImplementation(libs.androidx.compose.ui.tooling)
 }
